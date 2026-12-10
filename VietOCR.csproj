@@ -67,7 +67,7 @@
     <Reference Include="System.Xaml">
       <RequiredTargetFramework>4.0</RequiredTargetFramework>
     </Reference>
-    <Reference Include="Tesseract, Version=5.5.2.0, Culture=neutral, processorArchitecture=MSIL">
+    <Reference Include="Tesseract, Version=5.5.5.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>Library\Tesseract.dll</HintPath>
     </Reference>
@@ -292,7 +292,7 @@
     <Content Include="x64\libleptonica1870.dll">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
-    <Content Include="x64\libtesseract554.dll">
+    <Content Include="x64\libtesseract555.dll">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
     <Resource Include="readme_cs_pt.html">
