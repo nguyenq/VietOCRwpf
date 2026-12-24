@@ -258,3 +258,6 @@ Version 6.19.0 (9 December 2026)
 
 Version 6.19.1 (19 December 2026)
 - Update dependencies to address vulnerabilities
+
+Version 6.20.0 (24 December 2026)
+- Upgrade to Tesseract 5.5.6
